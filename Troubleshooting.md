@@ -1,0 +1,21 @@
+1.  Check for any known issues [here](https://github.com/jpd236/CrosswordScraper/issues)
+
+1.  Check for updates to your browser and the extension
+    -  For Chrome:
+       -  Visit Settings -> Help -> About Google Chrome and ensure you see "Chrome is up to date"
+       -  Visit Settings -> More tools -> Extensions and click "Update"
+    -  For Firefox: 
+       -  Visit Settings -> Help -> About Firefox and ensure you see "Firefox is up to date"
+       -  Visit Settings -> Add-ons and themes and then click Settings -> "Check for updates"
+
+1.  Determine if another extension is interfering. Temporarily toggle off all other extensions except for Crossword Scraper, and see if the problem still occurs. If not, reenable extensions one-by-one until the problem is reproduced to identify the conflict.
+
+1.  If all else fails, reproduce the crash in developer mode and [file a report](https://github.com/jpd236/CrosswordScraper/issues/new). Instructions for Chrome:
+    -  Download the most recent release, "CrosswordScraper-production-{version}.zip", from [here](https://github.com/jpd236/CrosswordScraper/releases) and unzip it into a folder somewhere
+    -  Go to Settings -> More tools -> Extensions
+    -  Disable the current version of Crossword Scraper
+    -  Enable "Developer mode" in the top right
+    -  Click "Load unpacked" and open the directory in which you unzipped the zip file from earlier. This should reenable CrosswordScraper in developer mode
+    -  Reproduce the problem
+    -  Go back to Settings -> More tools -> Extensions and see if an "Errors" button has appeared next to CrosswordScraper. If so, click it and send over a screenshot / copy-paste the text inside and include it with your report
+    Once you are done, be sure to undo your changes by removing the developer version of CrosswordScraper, turning off developer mode, and reenabling the regular version of CrosswordScraper.
