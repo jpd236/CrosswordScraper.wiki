@@ -18,4 +18,5 @@
     -  Click "Load unpacked" and open the directory in which you unzipped the zip file from earlier. This should reenable CrosswordScraper in developer mode
     -  Reproduce the problem
     -  Go back to Settings -> More tools -> Extensions and see if an "Errors" button has appeared next to CrosswordScraper. If so, click it and send over a screenshot / copy-paste the text inside and include it with your report
+
     Once you are done, be sure to undo your changes by removing the developer version of CrosswordScraper, turning off developer mode, and reenabling the regular version of CrosswordScraper.
