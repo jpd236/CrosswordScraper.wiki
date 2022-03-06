@@ -10,13 +10,16 @@
 
 1.  Determine if another extension is interfering. Temporarily toggle off all other extensions except for Crossword Scraper, and see if the problem still occurs. If not, reenable extensions one-by-one until the problem is reproduced to identify the conflict.
 
-1.  If all else fails, reproduce the crash in developer mode and [file a report](https://github.com/jpd236/CrosswordScraper/issues/new). Instructions for Chrome:
-    -  Download the most recent release, "CrosswordScraper-production-{version}.zip", from [here](https://github.com/jpd236/CrosswordScraper/releases) and unzip it into a folder somewhere
-    -  Go to Settings -> More tools -> Extensions
-    -  Disable the current version of Crossword Scraper
-    -  Enable "Developer mode" in the top right
-    -  Click "Load unpacked" and open the directory in which you unzipped the zip file from earlier. This should reenable CrosswordScraper in developer mode
-    -  Reproduce the problem
-    -  Go back to Settings -> More tools -> Extensions and see if an "Errors" button has appeared next to CrosswordScraper. If so, click it and send over a screenshot / copy-paste the text inside and include it with your report
+1.  Save a debug log by reproducing the issue and clicking the "Save debug log" link in the extension popup, then click "Report issue" to file a bug with the debug log attached.
 
-    Once you are done, be sure to undo your changes by removing the developer version of CrosswordScraper, turning off developer mode, and reenabling the regular version of CrosswordScraper.
+## Installing a custom release in Chrome
+
+-  Download the most recent release, "CrosswordScraper-production-{version}.zip", from [here](https://github.com/jpd236/CrosswordScraper/releases) and unzip it into a folder somewhere
+-  Go to Settings -> More tools -> Extensions
+-  Disable the current version of Crossword Scraper
+-  Enable "Developer mode" in the top right
+-  Click "Load unpacked" and open the directory in which you unzipped the zip file from earlier. This should reenable CrosswordScraper in developer mode
+-  Reproduce the problem
+-  Go back to Settings -> More tools -> Extensions and see if an "Errors" button has appeared next to CrosswordScraper. If so, click it and send over a screenshot / copy-paste the text inside and include it with your report
+
+Once you are done, be sure to undo your changes by removing the developer version of CrosswordScraper, turning off developer mode, and reenabling the regular version of CrosswordScraper.
