@@ -14,12 +14,12 @@
 
 ## Installing a custom release in Chrome
 
--  Download the most recent release, "CrosswordScraper-production-{version}.zip", from [here](https://github.com/jpd236/CrosswordScraper/releases) and unzip it into a folder somewhere
--  Go to Settings -> More tools -> Extensions
--  Disable the current version of Crossword Scraper
--  Enable "Developer mode" in the top right
--  Click "Load unpacked" and open the directory in which you unzipped the zip file from earlier. This should reenable CrosswordScraper in developer mode
--  Reproduce the problem
--  Go back to Settings -> More tools -> Extensions and see if an "Errors" button has appeared next to CrosswordScraper. If so, click it and send over a screenshot / copy-paste the text inside and include it with your report
+1.  Download the most recent release, "CrosswordScraper-production-{version}.zip", from [here](https://github.com/jpd236/CrosswordScraper/releases) and unzip it into a folder somewhere
+1.  Go to Settings -> More tools -> Extensions
+1.  Disable the current version of Crossword Scraper
+1.  Enable "Developer mode" in the top right
+1.  Click "Load unpacked" and open the directory in which you unzipped the zip file from earlier. This should reenable CrosswordScraper in developer mode
+
+If you have installed a custom version to reproduce a bug, once you have reproduced the problem, go back to Settings -> More tools -> Extensions and see if an "Errors" button has appeared next to CrosswordScraper. If so, click it and send over a screenshot or copy-paste the text inside and include it with your report.
 
 Once you are done, be sure to undo your changes by removing the developer version of CrosswordScraper, turning off developer mode, and reenabling the regular version of CrosswordScraper.
